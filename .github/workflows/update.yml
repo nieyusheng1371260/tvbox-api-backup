@@ -1,0 +1,57 @@
+name: TVBox 自动更新
+
+on:
+  schedule:
+    # 每天一次：UTC 23:00 = 北京时间次日 07:00
+    - cron: '0 23 * * *'
+  workflow_dispatch:  # 允许在 Actions 页面手动触发
+  push:
+    # 仅脚本/工作流本身改动时额外跑一次；产物目录变更不必重扫
+    paths:
+      - 'update.py'
+      - '.github/workflows/update.yml'
+
+# 与其他“写仓库”的工作流共用同一并发组，避免同时 push 互相冲突
+concurrency:
+  group: tvbox-repo-write
+  cancel-in-progress: false
+
+# 关键：允许工作流把生成的产物提交回本仓库
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      # 用工作流自带的 GITHUB_TOKEN 检出（不再依赖 GH_PAT，避免 secret 缺失/失效导致失败）
+      - uses: actions/checkout@v4
+
+      - name: 运行更新脚本
+        env:
+          CF_PROXY: https://tv.cc0cd.cc.cd
+        run: python3 update.py
+
+      - name: 推送更新
+        env:
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+        run: |
+          git config user.email "bot@tvbox.local"
+          git config user.name "TVBox Bot"
+          git add -A
+          git diff --cached --quiet && echo "无变更" && exit 0
+          git commit -m "auto update: $(date -u '+%Y-%m-%d %H:%M:%S')"
+
+          # 推送到本仓库 GitHub —— 使用 checkout 注入的 GITHUB_TOKEN，无需额外 PAT
+          git push origin HEAD:main
+
+          # 推送到 Gitee（未配置 GITEE_TOKEN 时自动跳过，不影响主流程）
+          if [ -n "${GITEE_TOKEN}" ]; then
+            git remote add gitee https://oauth2:${GITEE_TOKEN}@gitee.com/onm-hundred-and-eleven/tvyuan.git 2>/dev/null || true
+            git rm --cached tvbox_full.json 2>/dev/null || true
+            rm -f tvbox_full.json
+            git commit -m "gitee: 移除被拦截的全量版" 2>/dev/null || true
+            git push gitee HEAD:main --force 2>/dev/null || echo "Gitee 推送跳过"
+          else
+            echo "未配置 GITEE_TOKEN，跳过 Gitee 推送"
+          fi
