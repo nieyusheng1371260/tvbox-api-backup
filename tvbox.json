@@ -2,17 +2,17 @@
   "spider": "",
   "sites": [
     {
-      "key": "厂长┃二号",
-      "name": "[5667KB/s|4084ms|稳] 厂长┃二号",
+      "key": "120ms大奶子 | 采集",
+      "name": "[6923KB/s|230ms|稳] 120ms大奶子 | 采集",
       "type": 1,
-      "api": "https://api.changzhang.tv/api.php/provide/vod/",
+      "api": "https://apidanaizi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "*91麻豆",
-      "name": "[3890KB/s|283ms|稳] *91麻豆",
+      "key": "120ms麻豆 | 采集",
+      "name": "[6184KB/s|293ms|稳] 120ms麻豆 | 采集",
       "type": 1,
       "api": "https://91md.me/api.php/provide/vod/",
       "searchable": 1,
@@ -20,35 +20,17 @@
       "filterable": 0
     },
     {
-      "key": "第一┃资源",
-      "name": "[2296KB/s|524ms|稳] 第一┃资源",
-      "type": 1,
-      "api": "https://caiji.diyizy.net/api.php/provide/vod/",
+      "key": "119ms金鹰影视",
+      "name": "[5075KB/s|1953ms|稳] 119ms金鹰影视",
+      "type": 0,
+      "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/xml/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "🥣爱坤┃影视",
-      "name": "[1952KB/s|881ms|稳] 🥣爱坤┃影视",
-      "type": 1,
-      "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "💥丨爱看2k丨微广",
-      "name": "[1945KB/s|687ms|稳] 💥丨爱看2k丨微广",
-      "type": 1,
-      "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "鸡坤 | 采集",
-      "name": "[1932KB/s|783ms|稳] 鸡坤 | 采集",
+      "key": "120ms鸡坤 | 采集",
+      "name": "[4535KB/s|442ms|稳] 120ms鸡坤 | 采集",
       "type": 1,
       "api": "https://jkunzyapi.com/api.php/provide/vod/",
       "searchable": 1,
@@ -56,17 +38,17 @@
       "filterable": 0
     },
     {
-      "key": "采集视频3",
-      "name": "[1878KB/s|982ms|稳] 采集视频3",
-      "type": 1,
-      "api": "https://ikunzyapi.com/api.php/provide/vod",
+      "key": "119msiKun资源",
+      "name": "[4245KB/s|375ms|稳] 119msiKun资源",
+      "type": 0,
+      "api": "https://ikunzyapi.com/api.php/provide/vod/at/xml",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "奶香 | 采集",
-      "name": "[1796KB/s|1010ms|稳] 奶香 | 采集",
+      "key": "120ms奶香 | 采集",
+      "name": "[4201KB/s|596ms|稳] 120ms奶香 | 采集",
       "type": 1,
       "api": "https://naixxzy.com/api.php/provide/vod/",
       "searchable": 1,
@@ -74,8 +56,17 @@
       "filterable": 0
     },
     {
-      "key": "金鹰资源",
-      "name": "[1779KB/s|2660ms|稳] 金鹰资源",
+      "key": "120ms玉兔 | 采集",
+      "name": "[4176KB/s|588ms|稳] 120ms玉兔 | 采集",
+      "type": 1,
+      "api": "https://apiyutu.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "120ms金鹰资源",
+      "name": "[3792KB/s|1688ms|稳] 120ms金鹰资源",
       "type": 1,
       "api": "https://jyzyapi.com/provide/vod/",
       "searchable": 1,
@@ -83,10 +74,19 @@
       "filterable": 0
     },
     {
-      "key": "大奶子 | 采集",
-      "name": "[1711KB/s|804ms|稳] 大奶子 | 采集",
+      "key": "647ms🌼如意┃影视🌼",
+      "name": "[3783KB/s|939ms|稳] 647ms🌼如意┃影视🌼",
       "type": 1,
-      "api": "https://apidanaizi.com/api.php/provide/vod",
+      "api": "http://cj.rycjapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "120ms香奶 | 采集",
+      "name": "[3464KB/s|297ms|稳] 120ms香奶 | 采集",
+      "type": 0,
+      "api": "https://www.gdlsp.com/api/xml.php",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
