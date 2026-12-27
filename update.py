@@ -10,7 +10,7 @@ TVBox 聚合源自动更新（增强容错版 v3）
 
 双通道源采集（两路完全平等）：
   通道 A 第三方列表页  https://tvbox.clbug.com/user.php
-  通道 B 自有仓库      https://nieyusheng1371260.github.io/tvbox-config/nys-config.self.json
+  通道 B 自有仓库      https://raw.githubusercontent.com/nieyusheng1371260/tvbox-config/blob/main/upstreams.txt
   两路合并成同一个源池：按 URL 去重、统一探测延迟、统一参与采集站播放测速；
   排序一律按「播放速度 + 延迟」决定，快而稳的排在最前面，不因来自哪一路而有先后差别。
   仅当全部源都探测失败时才启用兜底，避免出现「源列表: 0」。
@@ -45,7 +45,7 @@ CF_PROXY = os.environ.get("CF_PROXY", "").strip()
 # ── 源配置 ──
 # 自有仓库只是源池中的一路，与第三方列表页完全平等：同样去重、同样测延迟、同样测速排序。
 SELF_SOURCES = [
-    ("nys自建", "https://nieyusheng1371260.github.io/tvbox-config/nys-config.self.json"),
+    ("nys自建", "https://raw.githubusercontent.com/nieyusheng1371260/tvbox-config/blob/main/upstreams.txt"),
 ]
 _env_self = os.environ.get("TVBOX_SELF_SOURCES", "").strip()
 if _env_self:
