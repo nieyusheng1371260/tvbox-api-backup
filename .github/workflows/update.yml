@@ -37,7 +37,7 @@ jobs:
 
           # 推送到 GitHub（全量）
           git remote set-url origin https://nieyusheng1371260:${GH_PAT}@github.com/nieyusheng1371260/tvbox-api-backup.git
-          git push origin HEAD:master
+          git push origin HEAD:main
 
           # 推送到 Gitee（tvbox_full.json 被审查拦截451，不推送）
           git remote add gitee https://oauth2:${GITEE_TOKEN}@gitee.com/onm-hundred-and-eleven/tvyuan.git 2>/dev/null || true
