@@ -1,0 +1,45 @@
+# 部署静态内容到 GitHub Pages
+# 说明：本文件即你仓库现有的 static.yml，逻辑未改，仅补注释。
+# 它是 push 到 main 时真正负责发布站点的那一条；与 jekyll-gh-pages.yml
+# 共用 concurrency group "pages"，因此两者同时触发时会串行排队，不会互相取消。
+name: Deploy static content to Pages
+
+on:
+  # 推送到默认分支 main 时触发
+  push:
+    branches: ["main"]
+
+  # 允许在 Actions 页面手动触发
+  workflow_dispatch:
+
+# 授予 GITHUB_TOKEN 部署 Pages 所需权限
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# 同一并发组内只允许一个部署运行；不取消进行中的运行，让生产部署跑完
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  # 单一部署作业：直接把仓库内容作为产物发布
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          # 上传整个仓库（产物 json/html 都在根目录）
+          path: '.'
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
