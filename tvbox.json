@@ -1,0 +1,97 @@
+{
+  "spider": "",
+  "sites": [
+    {
+      "key": "金鹰资源",
+      "name": "[45565KB/s|1447ms|稳] 金鹰资源",
+      "type": 1,
+      "api": "https://jyzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "[118ms|apple] 采集视频3 「tvyuan」 [1.3s]",
+      "name": "[31857KB/s|209ms|稳] [118ms|apple] 采集视频3 「tvyuan」 [1.3s]",
+      "type": 1,
+      "api": "https://ikunzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "[229ms|5] iKun资源 「tvyuan」 [1.5s]",
+      "name": "[31567KB/s|63ms|稳] [229ms|5] iKun资源 「tvyuan」 [1.5s]",
+      "type": 0,
+      "api": "https://ikunzyapi.com/api.php/provide/vod/at/xml",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "🐝金鹰资源",
+      "name": "[23174KB/s|2453ms|稳] 🐝金鹰资源",
+      "type": 1,
+      "api": "https://jyzyapi.com/provide/vod/at/xml",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "🅱️爱坤影视",
+      "name": "[22336KB/s|464ms|稳] 🅱️爱坤影视",
+      "type": 1,
+      "api": "https://ikunzy.net/api.php/provide/vod?",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "🅱️爱坤影院",
+      "name": "[16828KB/s|48ms|稳] 🅱️爱坤影院",
+      "type": 1,
+      "api": "https://ikunzy.net/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "鲸鱼资源",
+      "name": "[15442KB/s|1985ms|稳] 鲸鱼资源",
+      "type": 1,
+      "api": "https://jyzyapi.com/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "奶香 | 采集",
+      "name": "[14872KB/s|256ms|稳] 奶香 | 采集",
+      "type": 1,
+      "api": "https://naixxzy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "金鹰点播",
+      "name": "[14851KB/s|2055ms|稳] 金鹰点播",
+      "type": 1,
+      "api": "https://jinyingzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "金鹰资源",
+      "name": "[14443KB/s|3408ms|稳] 金鹰资源",
+      "type": 1,
+      "api": "https://jyzyapi.com/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  ],
+  "lives": [],
+  "parses": []
+}
