@@ -753,7 +753,7 @@ def main():
             site_keys.add(key)
             sname = str(pick_key(s, SITE_NAME_KEYS) or key)
             s["key"] = key
-              # s["name"] = f"[{lat}ms|{name}] {sname}"   # 两路来源名称前缀完全一致
+            # 两路来源名称前缀完全一致（ # s["name"] = f"[{lat}ms|{name}] {sname}" ）
             s["name"] = f"{lat}ms{sname.strip()}"        # 新：只留「延迟ms + 站名」upstreams.txt
             s["_lat"] = lat
             all_sites.append(s)
