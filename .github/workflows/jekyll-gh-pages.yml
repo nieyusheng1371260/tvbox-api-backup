@@ -11,9 +11,9 @@ on:
   # 仅手动触发
   workflow_dispatch:
 
-  # 如需要 push 时也自动跑，解开下面这两行：
-  # push:
-  #   branches: ["main"]
+  # 如需要 push 时也自动跑，解开下面这两行（把#去掉）：
+  push:
+      branches: ["main"]
 
 # 授予 GITHUB_TOKEN 部署 Pages 所需权限
 permissions:
