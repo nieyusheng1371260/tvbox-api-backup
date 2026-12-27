@@ -2,8 +2,14 @@ name: TVBox 自动更新
 
 on:
   schedule:
-    - cron: '0 * * * *'
-  workflow_dispatch:
+    # 每天一次：UTC 23:00 = 北京时间次日 07:00
+    - cron: '0 23 * * *'
+  workflow_dispatch:  # 允许手动触发
+  push:
+    # 仅在脚本/工作流本身改动时额外跑一次；tvbox/ 是产物目录，变更不必重扫
+    paths:
+      - 'python/**'
+      - '.github/workflows/update.yml'
 
 jobs:
   update:
