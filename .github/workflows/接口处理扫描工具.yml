@@ -1,5 +1,6 @@
 name: 接口扫描处理工具
-
+permissions:
+  contents: write
 # 新增：并发控制，确保与其他工作流（ry下载、api下载）排队串行执行
 concurrency:
   group: ${{ github.workflow }}
