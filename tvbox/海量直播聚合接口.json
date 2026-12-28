@@ -391,6 +391,108 @@
       "source": "摸鱼"
     },
     {
+      "name": "拾光频道",
+      "url": "https://jiekou.netlify.app/FM.json",
+      "ua": "",
+      "source": "时光"
+    },
+    {
+      "name": "AI拾光",
+      "url": "https://ghproxy.net/raw.githubusercontent.com/xmbjm/IPTV/master/output/user_result.txt",
+      "ua": "",
+      "source": "时光"
+    },
+    {
+      "name": "AIGuovin",
+      "url": "https://gitee.com/mytv-android/iptv-api/raw/master/output/result.m3u",
+      "ua": "",
+      "source": "时光"
+    },
+    {
+      "name": "看球",
+      "url": "http://php.cqshushu.ggff.net/kqt.php?公众号【医工学习日志】",
+      "ua": "",
+      "source": "时光"
+    },
+    {
+      "name": "世界杯拾光",
+      "url": "https://www.freetv.top/mgevent.m3u",
+      "ua": "",
+      "source": "时光"
+    },
+    {
+      "name": "电影频道",
+      "url": "https://ghproxy.cn/https://raw.githubusercontent.com/qinvision/Film-Television/main/dujuejiami.txt",
+      "ua": "",
+      "source": "时光"
+    },
+    {
+      "name": "smt直播",
+      "url": "http://iptv.herissmon.dpdns.org/jiekou/live.txt",
+      "ua": "Herissmon/2016",
+      "source": "时光"
+    },
+    {
+      "name": "拾光AI",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xmbjm/IPTV/master/output/user_result.m3u",
+      "ua": "",
+      "source": "时光"
+    },
+    {
+      "name": "网络Live",
+      "url": "https://tv.iill.top/m3u/Live",
+      "ua": "",
+      "source": "时光"
+    },
+    {
+      "name": "电视Live",
+      "url": "https://tv.iill.top/m3u/Gather",
+      "ua": "",
+      "source": "时光"
+    },
+    {
+      "name": "范明明Live",
+      "url": "https://live.fanmingming.cn/tv/m3u/ipv6.m3u",
+      "ua": "",
+      "source": "时光"
+    },
+    {
+      "name": "咪咕直播",
+      "url": "https://yun.urldwz.com/f/Q6y3ca/migu.m3u",
+      "ua": "",
+      "source": "时光"
+    },
+    {
+      "name": "虎牙一起看2线",
+      "url": "https://yun.urldwz.com/f/BE9PSL/huyayqk.m3u",
+      "ua": "okhttp/3.15",
+      "source": "时光"
+    },
+    {
+      "name": "斗鱼一起看2线",
+      "url": "https://yun.urldwz.com/f/NR9qiA/douyuyqk.m3u",
+      "ua": "okhttp/3.15",
+      "source": "时光"
+    },
+    {
+      "name": "YY轮播2线",
+      "url": "https://yun.urldwz.com/f/dlkycZ/yylunbo.m3u",
+      "ua": "okhttp/3.15",
+      "source": "时光"
+    },
+    {
+      "name": "B站直播1线",
+      "url": "https://yun.urldwz.com/f/9XBkHK/bilibili.m3u",
+      "ua": "okhttp/3.15",
+      "source": "时光"
+    },
+    {
+      "name": "APTV",
+      "url": "https://gh-proxy.com/https://github.com/Kimentanm/aptv/raw/master/m3u/iptv.m3u",
+      "ua": "okhttp/3.15,AptvPlayer/1.4.0",
+      "source": "时光"
+    },
+    {
       "name": "线路1",
       "url": "http://iptv.ruyitv.cc/m3u/tv.txt",
       "ua": "okhttp/3.15,AptvPlayer/1.4.1,Mozilla/5.0",
@@ -409,10 +511,10 @@
       "source": "星微Vip"
     },
     {
-      "name": "范明明",
-      "url": "https://live.fanmingming.cn/tv/m3u/ipv6.m3u",
+      "name": "Kimentanm4线",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "ua": "",
-      "source": "真六"
+      "source": "潇洒"
     },
     {
       "name": "肥羊直播",
@@ -427,37 +529,25 @@
       "source": "真六"
     },
     {
-      "name": "虎牙一起看2线",
+      "name": "虎牙一起看3线",
       "url": "https://9877.kstore.space/Live/huyayqk.m3u",
       "ua": "okhttp/3.15",
       "source": "真六"
     },
     {
-      "name": "斗鱼一起看2线",
+      "name": "斗鱼一起看3线",
       "url": "https://9877.kstore.space/Live/douyuyqk.m3u",
       "ua": "okhttp/3.15",
       "source": "真六"
     },
     {
-      "name": "YY轮播2线",
+      "name": "YY轮播3线",
       "url": "https://9877.kstore.space/Live/yylunbo.m3u",
       "ua": "okhttp/3.15",
       "source": "真六"
     },
     {
-      "name": "电视Live",
-      "url": "https://tv.iill.top/m3u/Gather",
-      "ua": "",
-      "source": "真六"
-    },
-    {
-      "name": "网络Live",
-      "url": "https://tv.iill.top/m3u/Live",
-      "ua": "",
-      "source": "真六"
-    },
-    {
-      "name": "APTV",
+      "name": "APTV1线",
       "url": "https://wget.la/https://github.com/Kimentanm/aptv/raw/master/m3u/iptv.m3u",
       "ua": "okhttp/3.15,AptvPlayer/1.4.0",
       "source": "真六"
@@ -475,12 +565,6 @@
       "source": "老张"
     },
     {
-      "name": "live1线",
-      "url": "http://xhztv.top/xhz/live.txt",
-      "ua": "okhttp/3.15",
-      "source": "聚玩"
-    },
-    {
       "name": "👖裤佬IPTV直播",
       "url": "https://iptv.445569.xyz/live.m3u",
       "ua": "",
@@ -493,55 +577,7 @@
       "source": "裤佬线路"
     },
     {
-      "name": "👖裤佬抖音直播",
-      "url": "https://douyin.445569.xyz/live.m3u",
-      "ua": "",
-      "source": "裤佬线路"
-    },
-    {
-      "name": "👖裤佬快手直播",
-      "url": "https://kuaishou.445569.xyz/list.m3u",
-      "ua": "",
-      "source": "裤佬线路"
-    },
-    {
-      "name": "👖裤佬虎牙直播",
-      "url": "https://hhhy.445569.xyz/live.m3u",
-      "ua": "",
-      "source": "裤佬线路"
-    },
-    {
-      "name": "👖裤佬斗鱼直播",
-      "url": "https://douyu.445569.xyz/live.m3u",
-      "ua": "",
-      "source": "裤佬线路"
-    },
-    {
-      "name": "👖裤佬酷狗直播",
-      "url": "https://kugou.445569.xyz/live.m3u",
-      "ua": "",
-      "source": "裤佬线路"
-    },
-    {
-      "name": "👖裤佬Twitch直播",
-      "url": "https://twitch.445569.xyz/live.m3u",
-      "ua": "",
-      "source": "裤佬线路"
-    },
-    {
-      "name": "👖裤佬TikTok直播",
-      "url": "https://tiktok.445569.xyz/live.m3u",
-      "ua": "",
-      "source": "裤佬线路"
-    },
-    {
-      "name": "🍿华视界APP抓包",
-      "url": "http://39.103.61.252:1230//hsj_live.php?token=28ac208ab34373b02f76de624851fabf",
-      "ua": "",
-      "source": "裤佬线路"
-    },
-    {
-      "name": "Kimentanm4线",
+      "name": "Kimentanm5线",
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "ua": "",
       "source": "饭太硬"

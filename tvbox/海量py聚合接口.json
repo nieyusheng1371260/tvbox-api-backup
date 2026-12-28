@@ -455,9 +455,9 @@
     },
     {
       "key": "网络直播",
-      "name": "🌇｜网络｜直播",
+      "name": "网络｜直播",
       "type": 3,
-      "api": "https://chigua.eu.org/py/网络直播.py",
+      "api": "https://jiekou.netlify.app/py/网络直播.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -466,7 +466,7 @@
       "key": "星芽短剧",
       "name": "星芽｜短剧",
       "type": 3,
-      "api": "https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/py/XYDJ.py",
+      "api": "https://jiekou.netlify.app/py/星芽短剧.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -806,9 +806,9 @@
     },
     {
       "key": "哔哩直播",
-      "name": "📺哔哩｜点播",
+      "name": "哔哩｜直播",
       "type": 3,
-      "api": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/哔哩直播.py",
+      "api": "https://jiekou.netlify.app/py/哔哩直播.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -916,7 +916,7 @@
       "key": "咕噜1080p.py",
       "name": "咕噜1080",
       "type": 3,
-      "api": "http://150.158.52.248/tgyg/py/咕噜1080p.py",
+      "api": "http://150.158.52.248/tgyglib/咕噜1080p.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -925,7 +925,7 @@
       "key": "九合一版",
       "name": "九合一版.py",
       "type": 3,
-      "api": "http://150.158.52.248/tgyg/py/九合一版.py",
+      "api": "http://150.158.52.248/tgyglib/九合一版.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -934,7 +934,7 @@
       "key": "各种豆采集.py",
       "name": "各种豆采集",
       "type": 3,
-      "api": "http://150.158.52.248/tgyg/py/各种豆采集.py",
+      "api": "http://150.158.52.248/tgyglib/各种豆采集.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -943,7 +943,7 @@
       "key": "初见影视.py",
       "name": "初见影视.py",
       "type": 3,
-      "api": "http://150.158.52.248/tgyg/py/初见影视.py",
+      "api": "http://150.158.52.248/tgyglib/初见影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -952,7 +952,7 @@
       "key": "4k-av",
       "name": "💓‍4k-av",
       "type": 3,
-      "api": "https://pan.szfx.top/down.php/21da377c5e328d67e943a2acc1947ff3.py",
+      "api": "http://150.158.52.248/tgyglib/21da377c5e328d67e943a2acc1947ff3.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1457,6 +1457,330 @@
       "name": "追忆",
       "type": 3,
       "api": "https://pan.szfx.top/down.php/df8416dcdee4dab62d8dd3c3a8e43831.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "短剧搜",
+      "name": "短剧搜",
+      "type": 3,
+      "api": "https://meow.668yun.top/c/ngxlqOPlzeGo/短剧搜.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "Emby",
+      "name": "Emby",
+      "type": 3,
+      "api": "https://meow.668yun.top/api/s/l43GNls2iZsvr6em51X5xr66DTRrhdZJ/Emby4K.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "椰子",
+      "name": "椰子",
+      "type": 3,
+      "api": "https://pan.szfx.top/down.php/00d2c2b1f00269354f1ec838663fa8f2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "幕启",
+      "name": "幕启",
+      "type": 3,
+      "api": "https://pan.szfx.top/down.php/442c4d44236655659687fb98c2f62625.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "文才",
+      "name": "文才｜APP",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/文才影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "哔哩｜APP",
+      "name": "哔哩｜APP",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/哔哩视频.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "锦鲤短剧",
+      "name": "萌鱼｜短剧",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/锦鲤短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "软软短剧",
+      "name": "软软｜短剧",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/软鸭短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "河马短剧",
+      "name": "河马｜短剧",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/河马短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "蓝莓短剧",
+      "name": "蓝莓｜短剧",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/蓝莓短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "爱看短剧",
+      "name": "爱看｜短剧",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/爱看短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "追星影视",
+      "name": "追星｜影视",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/追星影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "金牌影视",
+      "name": "金牌｜影视",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/金牌影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "猎手影视",
+      "name": "猎手｜影视",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/猎手影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "绝对PY",
+      "name": "绝对｜APP",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/绝对影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "小苹果PY",
+      "name": "水果｜APP",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/小苹果影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "云端PY",
+      "name": "云端｜APP",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/云端影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "若惜影视",
+      "name": "若惜｜APP",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/若惜影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "云速影视",
+      "name": "云速｜APP",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/云速影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "国外影视",
+      "name": "全球｜APP",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/国外剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "小红影视",
+      "name": "小红｜APP",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/小红影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "零度影视",
+      "name": "零度｜APP",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/零度影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "茶杯狐影视",
+      "name": "茶杯｜APP",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/茶杯狐影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "骚火影视",
+      "name": "骚火｜APP",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/骚火影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "柯南影视",
+      "name": "柯南｜APP",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/柯南影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "海马影视",
+      "name": "海马｜APP",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/海马影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "58影视",
+      "name": "五八｜APP",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/58视频.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "土豆浏览器",
+      "name": "土豆｜APP",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/土豆浏览器.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "奇库影视",
+      "name": "奇库｜APP",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/奇库影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "热热影视",
+      "name": "热热｜APP",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/热播影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "壹影视",
+      "name": "壹影｜APP",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/壹影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "BTT磁力",
+      "name": "磁力｜APP",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/BTT磁力.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "五八PY",
+      "name": "伍捌｜APP",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/五八影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "边缘影视",
+      "name": "边缘｜影视",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/边缘影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "嗷呜动漫",
+      "name": "嗷呜｜动漫",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/嗷呜动漫.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "看球PY",
+      "name": "球球｜看球",
+      "type": 3,
+      "api": "https://jiekou.netlify.app/py/球球.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
