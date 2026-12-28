@@ -18,7 +18,7 @@ on:
 
 # 与其他写仓库工作流共用同一并发组，GitHub 自动排队串行执行，互不干涉
 concurrency:
-  group: tvbox-repo-write
+  group: ${{ github.workflow }}
   cancel-in-progress: false
 
 permissions:
