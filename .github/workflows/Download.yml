@@ -5,7 +5,7 @@ on:
 
 # 与其他写仓库工作流共用同一并发组，避免 push 互相冲突
 concurrency:
-  group: tvbox-repo-write
+  group: ${{ github.workflow }}
   cancel-in-progress: false
 
 permissions:
