@@ -2,80 +2,26 @@
   "spider": "",
   "sites": [
     {
-      "key": "金鹰影视",
-      "name": "[5850KB/s|2866ms|稳] 金鹰影视",
-      "type": 0,
-      "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/xml/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "BT资源",
-      "name": "[5327KB/s|232ms|稳] BT资源",
+      "key": "🐬如意影视",
+      "name": "[9365KB/s|818ms|稳] 🐬如意影视",
       "type": 1,
-      "api": "http://bt4.cc/api.php/provide/vod/from/mdm3u8/",
+      "api": "https://cj.rycjapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "第一┃资源",
-      "name": "[4736KB/s|458ms|稳] 第一┃资源",
+      "key": "极风采集",
+      "name": "[8769KB/s|438ms|稳] 极风采集",
       "type": 1,
-      "api": "https://caiji.diyizy.net/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "❤ikun资源",
-      "name": "[4392KB/s|510ms|稳] ❤ikun资源",
-      "type": 1,
-      "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "iKun资源",
-      "name": "[4222KB/s|692ms|稳] iKun资源",
-      "type": 0,
-      "api": "https://ikunzyapi.com/api.php/provide/vod/at/xml",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "19Q资源",
-      "name": "[4081KB/s|274ms|稳] 19Q资源",
-      "type": 1,
-      "api": "https://19q.cc/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "🅱️爱坤影院",
-      "name": "[4078KB/s|351ms|稳] 🅱️爱坤影院",
-      "type": 1,
-      "api": "https://ikunzy.net/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "奶香 | 采集",
-      "name": "[3989KB/s|515ms|稳] 奶香 | 采集",
-      "type": 1,
-      "api": "https://naixxzy.com/api.php/provide/vod/",
+      "api": "https://2229527.xyz/caiji/wsy/wsy.php",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
       "key": "无水印采集",
-      "name": "[3903KB/s|776ms|稳] 无水印采集",
+      "name": "[8463KB/s|435ms|稳] 无水印采集",
       "type": 1,
       "api": "https://api.wsyzy.net/api.php/provide/vod/?ac=list",
       "searchable": 1,
@@ -83,10 +29,64 @@
       "filterable": 0
     },
     {
-      "key": "🅱️爱坤影视",
-      "name": "[3895KB/s|462ms|稳] 🅱️爱坤影视",
+      "key": "鲸鱼资源",
+      "name": "[7343KB/s|1976ms|稳] 鲸鱼资源",
       "type": 1,
-      "api": "https://ikunzy.net/api.php/provide/vod?",
+      "api": "https://jyzyapi.com/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "红牛资源(切)",
+      "name": "[7178KB/s|1831ms|稳] 红牛资源(切)",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "🐂 红牛",
+      "name": "[7064KB/s|1225ms|稳] 🐂 红牛",
+      "type": 1,
+      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "旺旺┃二号",
+      "name": "[6674KB/s|451ms|稳] 旺旺┃二号",
+      "type": 1,
+      "api": "https://api.wsyzy.net/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "💖分享金鹰",
+      "name": "[6235KB/s|1840ms|稳] 💖分享金鹰",
+      "type": 1,
+      "api": "https://jyzyapi.com/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "🅱️iKun资源",
+      "name": "[5620KB/s|975ms|稳] 🅱️iKun资源",
+      "type": 1,
+      "api": "https://ikzy1.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "🅱️爱坤影院",
+      "name": "[5587KB/s|221ms|稳] 🅱️爱坤影院",
+      "type": 1,
+      "api": "https://ikunzy.net/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
