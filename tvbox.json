@@ -2,35 +2,44 @@
   "spider": "",
   "sites": [
     {
-      "key": "🐬如意影视",
-      "name": "[9365KB/s|818ms|稳] 🐬如意影视",
+      "key": "成人03",
+      "name": "[5172KB/s|306ms|稳] 成人03",
       "type": 1,
-      "api": "https://cj.rycjapi.com/api.php/provide/vod",
+      "api": "http://madouse.la/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "极风采集",
-      "name": "[8769KB/s|438ms|稳] 极风采集",
+      "key": "19Q资源",
+      "name": "[4864KB/s|310ms|稳] 19Q资源",
       "type": 1,
-      "api": "https://2229527.xyz/caiji/wsy/wsy.php",
+      "api": "https://19q.cc/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "无水印采集",
-      "name": "[8463KB/s|435ms|稳] 无水印采集",
+      "key": "成人19",
+      "name": "[4091KB/s|329ms|稳] 成人19",
       "type": 1,
-      "api": "https://api.wsyzy.net/api.php/provide/vod/?ac=list",
+      "api": "http://91md.me/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "麻豆视频|AV",
+      "name": "[4020KB/s|199ms|稳] 麻豆视频|AV",
+      "type": 1,
+      "api": "http://www.madouse.la/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
       "key": "鲸鱼资源",
-      "name": "[7343KB/s|1976ms|稳] 鲸鱼资源",
+      "name": "[3991KB/s|2044ms|稳] 鲸鱼资源",
       "type": 1,
       "api": "https://jyzyapi.com/provide/vod",
       "searchable": 1,
@@ -38,55 +47,46 @@
       "filterable": 0
     },
     {
-      "key": "红牛资源(切)",
-      "name": "[7178KB/s|1831ms|稳] 红牛资源(切)",
+      "key": "*91麻豆",
+      "name": "[3959KB/s|334ms|稳] *91麻豆",
       "type": 1,
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "api": "https://91md.me/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "🐂 红牛",
-      "name": "[7064KB/s|1225ms|稳] 🐂 红牛",
+      "key": "金鹰点播",
+      "name": "[3690KB/s|2293ms|稳] 金鹰点播",
       "type": 1,
-      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
+      "api": "https://jinyingzy.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "旺旺┃二号",
-      "name": "[6674KB/s|451ms|稳] 旺旺┃二号",
+      "key": "🦅 金鹰",
+      "name": "[3565KB/s|1899ms|稳] 🦅 金鹰",
       "type": 1,
-      "api": "https://api.wsyzy.net/api.php/provide/vod/",
+      "api": "https://jyzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "💖分享金鹰",
-      "name": "[6235KB/s|1840ms|稳] 💖分享金鹰",
+      "key": "金鹰点播",
+      "name": "[3465KB/s|2928ms|稳] 金鹰点播",
       "type": 1,
-      "api": "https://jyzyapi.com/provide/vod/",
+      "api": "https://jinyingzy.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "🅱️iKun资源",
-      "name": "[5620KB/s|975ms|稳] 🅱️iKun资源",
+      "key": "🐝金鹰资源",
+      "name": "[3290KB/s|2183ms|稳] 🐝金鹰资源",
       "type": 1,
-      "api": "https://ikzy1.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "🅱️爱坤影院",
-      "name": "[5587KB/s|221ms|稳] 🅱️爱坤影院",
-      "type": 1,
-      "api": "https://ikunzy.net/api.php/provide/vod",
+      "api": "https://jyzyapi.com/provide/vod/at/xml",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
