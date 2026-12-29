@@ -110,7 +110,7 @@ OK资源网采集|资源｜采集|type: 1|api: https://okzyw9.com/api.php/provid
 无限采集|️无限｜采集|type: 1|api: https://api.wuxianzy.net/api.php/provide/vod/
 旺旺短剧|旺旺短剧|type: 1|api: https://zhangqun1818.serv00.net/ww.php
 CNTV低分辨|CNTV低分辨|type: 1|api: https://zhangqun1818.serv00.net/cctv.php
-3|👖体育|type: 1|api: https://jsnzkpg.de5.net/t4.json
+3|👖体育|type: 1|api: https://ty.jsnzkpg.de5.net/t4.json
 柚子资源|🍊柚子资源|type: 0|api: https://api.yzzy-api.com/inc/api.php
 豆瓣|豆瓣 | 采集|type: 1|api: https://caiji.dbzy5.com/api.php/provide/vod/
 cms_subo|速播┃资源|type: 1|api: https://subocj.com/api.php/provide/vod/
