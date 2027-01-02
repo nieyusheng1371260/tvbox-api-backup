@@ -2,35 +2,8 @@
   "spider": "",
   "sites": [
     {
-      "key": "旺旺┃二号",
-      "name": "[5141KB/s|800ms|稳] 旺旺┃二号",
-      "type": 1,
-      "api": "https://api.wsyzy.net/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "极风采集",
-      "name": "[4454KB/s|891ms|稳] 极风采集",
-      "type": 1,
-      "api": "https://2229527.xyz/caiji/wsy/wsy.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "无水印采集",
-      "name": "[2431KB/s|899ms|稳] 无水印采集",
-      "type": 1,
-      "api": "https://api.wsyzy.net/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "采集",
-      "name": "[2308KB/s|906ms|稳] 采集",
+      "key": "👖奈飞",
+      "name": "[13534KB/s|958ms|稳] 👖奈飞",
       "type": 1,
       "api": "https://api.wsyzy.net/api.php/provide/vod",
       "searchable": 1,
@@ -38,44 +11,62 @@
       "filterable": 0
     },
     {
-      "key": "💕jkun(直连)",
-      "name": "[1951KB/s|1020ms|稳] 💕jkun(直连)",
+      "key": "旺旺┃二号",
+      "name": "[12678KB/s|1143ms|稳] 旺旺┃二号",
       "type": 1,
-      "api": "https://jkunzyapi.com/api.php/provide/vod/?ac=list",
+      "api": "https://api.wsyzy.net/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "🐔 爱坤",
-      "name": "[1930KB/s|1059ms|稳] 🐔 爱坤",
+      "key": "乡村电视",
+      "name": "[5071KB/s|1366ms|稳] 乡村电视",
       "type": 1,
-      "api": "https://ikunzyapi.com/api.php/provide/vod",
+      "api": "https://9c74296dd85649b3a03c0d438b3b0374.sg2.agentos-app.run/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "🅱️爱坤影院",
-      "name": "[1912KB/s|697ms|稳] 🅱️爱坤影院",
+      "key": "极风采集",
+      "name": "[4569KB/s|1019ms|稳] 极风采集",
       "type": 1,
-      "api": "https://ikunzy.net/api.php/provide/vod",
+      "api": "https://2229527.xyz/caiji/wsy/wsy.php",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "💥丨爱看2k丨微广",
-      "name": "[1889KB/s|1057ms|稳] 💥丨爱看2k丨微广",
+      "key": "第一┃资源",
+      "name": "[3042KB/s|622ms|稳] 第一┃资源",
       "type": 1,
-      "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
+      "api": "https://caiji.diyizy.net/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "无水印采集",
+      "name": "[2853KB/s|1075ms|稳] 无水印采集",
+      "type": 1,
+      "api": "https://api.wsyzy.net/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "红牛资源",
+      "name": "[2377KB/s|2472ms|稳] 红牛资源",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/at/josn/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
       "key": "🅱️iKun资源",
-      "name": "[1884KB/s|1053ms|稳] 🅱️iKun资源",
+      "name": "[2015KB/s|1093ms|稳] 🅱️iKun资源",
       "type": 1,
       "api": "https://ikzy1.com/api.php/provide/vod/",
       "searchable": 1,
@@ -83,10 +74,19 @@
       "filterable": 0
     },
     {
-      "key": "鸡坤 | 采集",
-      "name": "[1882KB/s|908ms|稳] 鸡坤 | 采集",
+      "key": "🅱️爱坤影视",
+      "name": "[1954KB/s|830ms|稳] 🅱️爱坤影视",
       "type": 1,
-      "api": "https://jkunzyapi.com/api.php/provide/vod/",
+      "api": "https://ikunzy.net/api.php/provide/vod?",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "奶香香|AV",
+      "name": "[1914KB/s|1266ms|稳] 奶香香|AV",
+      "type": 1,
+      "api": "https://Naixxzy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
